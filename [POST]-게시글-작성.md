@@ -9,7 +9,7 @@
 ```json
 
 {
-    "tagName": "디자이너",             --> 커뮤니티 태그 이름
+    "tagName": "디자이너",                   --> 커뮤니티 태그 이름
     "subject": "제목",
     "contents": "본문"
 }
@@ -32,8 +32,8 @@
     "message": "게시글 생성 성공",
     "data": {
         "post": {
-            "id": 10,
-            "communityId": 1,               - 디자이너 커뮤니티 태그 id
+            "id": 10,                        --> 게시글 id
+            "communityId": 1,                --> 디자이너 커뮤니티 태그 id
             "subject": "제목",
             "nickname": null,
             "commentCnt": 0,
