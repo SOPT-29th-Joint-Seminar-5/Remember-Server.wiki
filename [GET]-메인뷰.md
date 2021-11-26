@@ -23,7 +23,7 @@
 {
     "status": 200,
     "success": true,
-    "message": "유저 조회 성공",
+    "message": "메인 뷰 데이터 조회 성공",
     "data": {
         "mainList": [
             {
