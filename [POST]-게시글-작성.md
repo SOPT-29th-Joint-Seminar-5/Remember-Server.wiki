@@ -9,9 +9,9 @@
 ```json
 
 {
-    "tagName": ${커뮤니티 태그},
-    "subject": ${제목},
-    "contents": ${본문}
+    "tagName": "디자이너",             --> 커뮤니티 태그 이름
+    "subject": "제목",
+    "contents": "본문"
 }
 
 ```
@@ -33,13 +33,13 @@
     "data": {
         "post": {
             "id": 10,
-            "communityId": ${커뮤니티 태그 id},
+            "communityId": 1,               - 디자이너 커뮤니티 태그 id
             "subject": "제목",
             "nickname": null,
             "commentCnt": 0,
             "likeCnt": 0,
             "duty": null,
-            "contents": "내용"
+            "contents": "본문"
         }
     }
 }
