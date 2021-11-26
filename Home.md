@@ -1,5 +1,5 @@
 
-## 📍BaseURL: https://asia-northeast3-whatcolor-d1250.cloudfunctions.net/api
+## 📍BaseURL: 
 <br>
 
 
