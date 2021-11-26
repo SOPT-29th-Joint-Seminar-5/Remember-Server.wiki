@@ -1,5 +1,5 @@
 
-## 📍BaseURL: 
+## 📍BaseURL: https://asia-northeast3-sopt-29th-joint-seminar-5.cloudfunctions.net/api
 <br>
 
 
